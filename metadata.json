@@ -1,0 +1,15 @@
+{
+  "KPlugin": {
+    "Id": "jmcavanillas.Minimal",
+    "Name": "Minimal",
+    "Description": "A minimal KDecoration3 window decoration",
+    "Version": "0.1",
+    "ServiceTypes": [
+      "org.kde.kdecoration3"
+    ]
+  },
+  "X-KDE-ConfigModule": "kcm_minimaldecoration",
+  "org.kde.kdecoration3": {
+    "blur": false
+  }
+}

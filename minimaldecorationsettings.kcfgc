@@ -1,0 +1,6 @@
+File=minimaldecoration.kcfg
+ClassName=MinimalDecorationSettings
+Singleton=true
+Mutators=true
+DefaultValueGetters=true
+GenerateProperties=true

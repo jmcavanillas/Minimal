@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Id": "kcm_minimaldecoration",
+    "Name": "Minimal Decoration",
+    "Description": "Configure the Minimal window decoration",
+    "Version": "0.1",
+    "License": "GPL-3.0-or-later",
+    "FormFactors": [
+      "desktop"
+    ]
+  }
+}

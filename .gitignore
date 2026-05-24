@@ -1,0 +1,27 @@
+# Build directories
+/build/
+/cmake-build-*/
+
+# CMake generated files
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/install_manifest.txt
+/compile_commands.json
+/CTestTestfile.cmake
+/Testing/
+/Makefile
+
+# CPack
+/CPackConfig.cmake
+/CPackSourceConfig.cmake
+/_CPack_Packages/
+
+# Ninja
+/.ninja_deps
+/.ninja_log
+/build.ninja
+
+# IDE/editor metadata often used with CMake
+/.idea/
+/.vscode/
