@@ -4,7 +4,7 @@
     "Name": "Minimal Decoration",
     "Description": "Configure the Minimal window decoration",
     "Version": "0.1",
-    "License": "GPL-3.0-or-later",
+    "License": "BSD-3-Clause",
     "FormFactors": [
       "desktop"
     ]

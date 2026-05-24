@@ -2,8 +2,9 @@
   "KPlugin": {
     "Id": "jmcavanillas.Minimal",
     "Name": "Minimal",
-    "Description": "A minimal KDecoration3 window decoration",
+    "Description": "A Minimal Decoration Frame for KDE",
     "Version": "0.1",
+    "License": "BSD-3-Clause",
     "ServiceTypes": [
       "org.kde.kdecoration3"
     ]
